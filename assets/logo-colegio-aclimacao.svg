@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 520" role="img" aria-labelledby="title desc">
+  <title id="title">Logo Colégio Aclimação</title>
+  <desc id="desc">Marca em formato triangular com as letras C e A e o nome Colégio Aclimação.</desc>
+  <defs>
+    <clipPath id="leftPanel">
+      <path d="M72 344 284 86c30-37 79-37 109 0l1 1v342c0 31-34 50-60 33L86 388c-18-11-25-30-14-44Z" />
+    </clipPath>
+    <clipPath id="rightPanel">
+      <path d="M394 87 548 344c11 14 4 33-14 44L286 462c-26 17-60-2-60-33V87c31-38 108-38 168 0Z" />
+    </clipPath>
+  </defs>
+
+  <path fill="#fff" d="M293 36c-37 0-71 16-94 44L31 284c-42 51-27 128 30 162l184 109c39 23 89 23 128 0l184-109c57-34 72-111 30-162L419 80c-23-28-57-44-94-44h-32Z" transform="translate(0 -26)" />
+  <path fill="#00006F" d="M292 55c-31 0-60 14-80 38L45 297c-34 41-22 104 24 132l184 109c35 21 78 21 113 0l184-109c46-28 58-91 24-132L407 93c-20-24-49-38-80-38h-35Zm0 19h35c25 0 49 11 65 31l167 204c27 33 18 83-19 105L356 523c-29 17-64 17-93 0L79 414c-37-22-46-72-19-105L227 105c16-20 40-31 65-31Z" transform="translate(0 -26)" />
+
+  <g transform="translate(0 -26)">
+    <path fill="#fff" d="M72 344 240 140c30-37 79-37 109 0l17 21v315c0 31-34 50-60 33L86 388c-18-11-25-30-14-44Z" />
+    <path fill="#00006F" d="M366 161 548 344c11 14 4 33-14 44L314 509c-26 17-60-2-60-33V161c31-38 81-38 112 0Z" />
+    <path fill="#00006F" d="M113 369 256 195c24-30 58-31 85-9l-16-19c-25-30-65-30-90 0L86 348c-12 15-8 38 8 48l191 112c2 1 5 3 8 4L123 412c-19-11-24-29-10-43Z" opacity=".9" />
+
+    <text x="178" y="340" fill="#00006F" font-family="Arial Black, Inter, sans-serif" font-size="154" font-weight="900" transform="rotate(-3 178 340)">C</text>
+    <text x="360" y="342" fill="#fff" font-family="Arial Black, Inter, sans-serif" font-size="174" font-weight="900" transform="rotate(-3 360 342)">A</text>
+    <text x="99" y="434" fill="#00006F" font-family="Arial Black, Inter, sans-serif" font-size="39" font-weight="900" transform="rotate(25 99 434)">COLÉGIO</text>
+    <text x="371" y="452" fill="#fff" font-family="Arial Black, Inter, sans-serif" font-size="42" font-weight="900" transform="rotate(-25 371 452)">ACLIMAÇÃO</text>
+  </g>
+</svg>
